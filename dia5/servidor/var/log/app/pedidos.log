@@ -1,0 +1,120 @@
+2027-02-15 08:02:23 INFO pedido 5000 registrado por marta
+2027-02-15 08:05:26 INFO pedido 5001 registrado por ana
+2027-02-15 08:06:40 INFO pedido 5002 registrado por ana
+2027-02-15 08:07:24 INFO pedido 5003 registrado por marta
+2027-02-15 08:09:51 INFO pedido 5004 registrado por marta
+2027-02-15 08:12:04 INFO pedido 5005 registrado por ana
+2027-02-15 08:13:28 INFO pedido 5006 registrado por marta
+2027-02-15 08:14:57 ERROR no se puede escribir el pedido 5007
+2027-02-15 08:17:43 INFO pedido 5008 registrado por ana
+2027-02-15 08:18:53 INFO pedido 5009 registrado por marta
+2027-02-15 08:19:56 INFO pedido 5010 registrado por marta
+2027-02-15 08:21:08 INFO pedido 5011 registrado por ana
+2027-02-15 08:24:04 INFO pedido 5012 registrado por marta
+2027-02-15 08:25:33 INFO pedido 5013 registrado por ana
+2027-02-15 08:26:19 INFO pedido 5014 registrado por marta
+2027-02-15 08:27:01 INFO pedido 5015 registrado por ana
+2027-02-15 08:27:56 INFO pedido 5016 registrado por ana
+2027-02-15 08:29:35 INFO pedido 5017 registrado por marta
+2027-02-15 08:32:11 INFO pedido 5018 registrado por ana
+2027-02-15 08:34:50 ERROR no se puede escribir el pedido 5019
+2027-02-15 08:35:27 INFO pedido 5020 registrado por marta
+2027-02-15 08:38:02 INFO pedido 5021 registrado por ana
+2027-02-15 08:38:59 INFO pedido 5022 registrado por ana
+2027-02-15 08:42:06 ERROR no se puede escribir el pedido 5023
+2027-02-15 08:44:12 INFO pedido 5024 registrado por ana
+2027-02-15 08:47:31 INFO pedido 5025 registrado por ana
+2027-02-15 08:50:17 INFO pedido 5026 registrado por marta
+2027-02-15 08:51:28 INFO pedido 5027 registrado por marta
+2027-02-15 08:52:12 INFO pedido 5028 registrado por ana
+2027-02-15 08:55:32 INFO pedido 5029 registrado por marta
+2027-02-15 08:56:41 INFO pedido 5030 registrado por marta
+2027-02-15 08:59:26 INFO pedido 5031 registrado por ana
+2027-02-15 09:01:53 INFO pedido 5032 registrado por ana
+2027-02-15 09:04:21 INFO pedido 5033 registrado por ana
+2027-02-15 09:06:37 ERROR no se puede escribir el pedido 5034
+2027-02-15 09:08:54 INFO pedido 5035 registrado por ana
+2027-02-15 09:10:08 INFO pedido 5036 registrado por marta
+2027-02-15 09:12:40 ERROR no se puede escribir el pedido 5037
+2027-02-15 09:13:53 INFO pedido 5038 registrado por marta
+2027-02-15 09:14:17 WARN respuesta lenta de la base de datos (8 s)
+2027-02-15 09:17:05 INFO pedido 5040 registrado por marta
+2027-02-15 09:17:37 INFO pedido 5041 registrado por marta
+2027-02-15 09:20:41 INFO pedido 5042 registrado por ana
+2027-02-15 09:22:08 INFO pedido 5043 registrado por ana
+2027-02-15 09:24:18 INFO pedido 5044 registrado por marta
+2027-02-15 09:25:46 INFO pedido 5045 registrado por marta
+2027-02-15 09:27:21 INFO pedido 5046 registrado por ana
+2027-02-15 09:30:29 INFO pedido 5047 registrado por ana
+2027-02-15 09:31:03 INFO pedido 5048 registrado por ana
+2027-02-15 09:34:22 INFO pedido 5049 registrado por ana
+2027-02-15 09:36:57 INFO pedido 5050 registrado por ana
+2027-02-15 09:38:21 INFO pedido 5051 registrado por marta
+2027-02-15 09:40:14 INFO pedido 5052 registrado por ana
+2027-02-15 09:41:56 INFO pedido 5053 registrado por ana
+2027-02-15 09:43:32 INFO pedido 5054 registrado por marta
+2027-02-15 09:45:26 INFO pedido 5055 registrado por marta
+2027-02-15 09:46:51 INFO pedido 5056 registrado por marta
+2027-02-15 09:47:19 INFO pedido 5057 registrado por ana
+2027-02-15 09:49:23 INFO pedido 5058 registrado por ana
+2027-02-15 09:52:16 INFO pedido 5059 registrado por marta
+2027-02-15 09:54:06 INFO pedido 5060 registrado por marta
+2027-02-15 09:57:16 INFO pedido 5061 registrado por ana
+2027-02-15 10:00:29 INFO pedido 5062 registrado por ana
+2027-02-15 10:01:20 INFO pedido 5063 registrado por marta
+2027-02-15 10:02:01 INFO pedido 5064 registrado por ana
+2027-02-15 10:04:25 INFO pedido 5065 registrado por ana
+2027-02-15 10:05:04 INFO pedido 5066 registrado por ana
+2027-02-15 10:06:41 INFO pedido 5067 registrado por marta
+2027-02-15 10:08:44 ERROR no se puede escribir el pedido 5068
+2027-02-15 10:10:23 WARN respuesta lenta de la base de datos (5 s)
+2027-02-15 10:13:00 INFO pedido 5070 registrado por marta
+2027-02-15 10:14:48 INFO pedido 5071 registrado por marta
+2027-02-15 10:16:13 INFO pedido 5072 registrado por ana
+2027-02-15 10:18:40 INFO pedido 5073 registrado por ana
+2027-02-15 10:20:34 INFO pedido 5074 registrado por ana
+2027-02-15 10:23:02 INFO pedido 5075 registrado por ana
+2027-02-15 10:23:27 INFO pedido 5076 registrado por ana
+2027-02-15 10:26:00 INFO pedido 5077 registrado por ana
+2027-02-15 10:28:33 INFO pedido 5078 registrado por ana
+2027-02-15 10:30:59 INFO pedido 5079 registrado por ana
+2027-02-15 10:32:52 INFO pedido 5080 registrado por marta
+2027-02-15 10:35:20 ERROR no se puede escribir el pedido 5081
+2027-02-15 10:37:44 INFO pedido 5082 registrado por marta
+2027-02-15 10:41:00 INFO pedido 5083 registrado por marta
+2027-02-15 10:42:53 ERROR no se puede escribir el pedido 5084
+2027-02-15 10:45:48 INFO pedido 5085 registrado por marta
+2027-02-15 10:46:52 WARN respuesta lenta de la base de datos (8 s)
+2027-02-15 10:47:40 ERROR no se puede escribir el pedido 5087
+2027-02-15 10:50:12 INFO pedido 5088 registrado por ana
+2027-02-15 10:52:58 WARN respuesta lenta de la base de datos (6 s)
+2027-02-15 10:54:58 INFO pedido 5090 registrado por marta
+2027-02-15 10:56:38 INFO pedido 5091 registrado por ana
+2027-02-15 10:59:18 INFO pedido 5092 registrado por ana
+2027-02-15 11:02:20 INFO pedido 5093 registrado por marta
+2027-02-15 11:03:34 INFO pedido 5094 registrado por ana
+2027-02-15 11:05:36 WARN respuesta lenta de la base de datos (6 s)
+2027-02-15 11:08:01 INFO pedido 5096 registrado por ana
+2027-02-15 11:10:27 INFO pedido 5097 registrado por ana
+2027-02-15 11:13:07 INFO pedido 5098 registrado por ana
+2027-02-15 11:15:05 WARN respuesta lenta de la base de datos (7 s)
+2027-02-15 11:15:52 ERROR no se puede escribir el pedido 5100
+2027-02-15 11:17:36 INFO pedido 5101 registrado por marta
+2027-02-15 11:18:34 INFO pedido 5102 registrado por marta
+2027-02-15 11:21:17 INFO pedido 5103 registrado por marta
+2027-02-15 11:22:27 INFO pedido 5104 registrado por marta
+2027-02-15 11:22:51 WARN respuesta lenta de la base de datos (5 s)
+2027-02-15 11:24:46 INFO pedido 5106 registrado por marta
+2027-02-15 11:26:27 ERROR no se puede escribir el pedido 5107
+2027-02-15 11:29:19 INFO pedido 5108 registrado por marta
+2027-02-15 11:32:33 INFO pedido 5109 registrado por marta
+2027-02-15 11:35:06 INFO pedido 5110 registrado por marta
+2027-02-15 11:38:07 ERROR no se puede escribir el pedido 5111
+2027-02-15 11:39:02 INFO pedido 5112 registrado por ana
+2027-02-15 11:40:06 INFO pedido 5113 registrado por ana
+2027-02-15 11:41:00 INFO pedido 5114 registrado por ana
+2027-02-15 11:44:11 INFO pedido 5115 registrado por ana
+2027-02-15 11:44:56 INFO pedido 5116 registrado por ana
+2027-02-15 11:46:51 INFO pedido 5117 registrado por ana
+2027-02-15 11:49:07 INFO pedido 5118 registrado por ana
+2027-02-15 11:51:15 INFO pedido 5119 registrado por ana

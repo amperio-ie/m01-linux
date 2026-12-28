@@ -1,0 +1,12 @@
+Cartonajes Farolillo, S. L. (empresa ficticia)
+Servidor: srv-farolillo
+
+Esta carpeta es una copia simplificada del sistema de ficheros del servidor,
+preparada para analizarla sin tocar el original.
+
+  etc/       configuración
+  home/      carpetas personales de las usuarias y los usuarios
+  var/log/   registros (logs) de los servicios
+  tmp/       ficheros temporales
+
+Tu encargo: orientarte, localizar información y anotar lo que te llame la atención.

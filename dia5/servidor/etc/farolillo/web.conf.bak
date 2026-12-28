@@ -1,0 +1,4 @@
+# Copia antigua: no deberia seguir aqui
+listen 8080
+db_user=pedidos
+db_password=Cambiame-2024

@@ -1,0 +1,4 @@
+{
+  "name": "M01 Linux",
+  "postCreateCommand": "bash .devcontainer/setup.sh"
+}

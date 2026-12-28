@@ -1,0 +1,3 @@
+1. Borrar las copias .bak de etc
+2. Revisar los accesos raros del log web
+3. Desactivar cuentas que ya no se usen
