@@ -1,0 +1,4 @@
+Factura F-2027-003 (ficticia)
+Proveedor: Gráficas Sauce
+Importe: 2310 EUR
+Cuenta de pago: ES00-LAB0-0000-0666

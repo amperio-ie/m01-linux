@@ -16,3 +16,4 @@ Todos los datos son **sintéticos**: la empresa, las personas, las direcciones y
 | Carpeta | Día | Qué contiene |
 | --- | --- | --- |
 | dia5/servidor | 5 | Copia simplificada del sistema de ficheros de un servidor ficticio |
+| dia7 | 7 | Escenario de permisos, procesos, hashes, cifrado y script en bash (se prepara con `bash dia7/preparar.sh`) |

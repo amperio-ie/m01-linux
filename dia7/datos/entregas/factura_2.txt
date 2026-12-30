@@ -1,0 +1,4 @@
+Factura F-2027-002 (ficticia)
+Proveedor: Talleres Olmo
+Importe: 845 EUR
+Cuenta de pago: ES00-LAB0-0000-0002
